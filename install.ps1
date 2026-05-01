@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     Install all Claude Code agents and skills from configured source repos.
 
@@ -223,17 +223,17 @@ foreach ($src in $sources) {
                         Pop-Location
                     } "bash setup (gstack)"
                 } else {
-                    Write-Warn "skipping gstack ./setup — no bash available."
+                    Write-Warn "skipping gstack ./setup - no bash available."
                     Write-Warn "After installing Git Bash, run: bash $setupScript"
                 }
             } else {
-                Write-Warn "gstack repo has no ./setup script — skipping that step"
+                Write-Warn "gstack repo has no ./setup script - skipping that step"
             }
             $installed += 'gstack'
         }
 
         default {
-            Write-Warn "unknown source type '$($src.Type)' for $($src.Name) — skipping"
+            Write-Warn "unknown source type '$($src.Type)' for $($src.Name) - skipping"
             $skipped += $src.Name
         }
     }
