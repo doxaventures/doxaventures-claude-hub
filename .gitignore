@@ -1,0 +1,11 @@
+# Local cache of cloned source repos — never commit
+.cache/
+
+# Install logs
+install.log
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
