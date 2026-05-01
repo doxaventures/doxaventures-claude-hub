@@ -20,6 +20,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+$env:GIT_REDIRECT_STDERR = '2>&1'
 
 # ---- paths ----
 $HubRoot       = $PSScriptRoot
